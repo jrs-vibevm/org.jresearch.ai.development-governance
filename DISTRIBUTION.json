@@ -1,19 +1,19 @@
 {
   "package": "org.jresearch.ai/development-governance",
-  "payload_sha256": "7320317ac8a6289ec987cdbd3814ac668cec7774f9d9fd63d099c371991bee62",
+  "payload_sha256": "33614896eef1fa6567e655b327ab4a1e03a039fc7d62931f51a6070df554784f",
   "schema": 1,
   "sha256": {
-    "CHANGELOG.md": "7a66ae14c2ef84e1c7ec98f6a9267d1c3ce07ebc6344da8f7457581d4a3ee4d3",
+    "CHANGELOG.md": "2cb72c311e6f59894d18e7dff1a927d873a9c3b9169505409223f0040c005cd5",
     "LICENSE": "89a08ec77ff61e57c9e2da6d604d696bbe894f7f6f70de0d557022b2a9a8b853",
-    "README.md": "0402c9ccff22f498dcfc56d324624dad5c38063143674af8902fe2e5ee1cb68d",
+    "README.md": "fd44dbd965ad8fd690124e5bd8d10cd61ccd48c80c8780c4dd536e8ccbc3d086",
     "tools/chatgpt/README.md": "d48fa76f00991f2e5f0f54e8b759f06d6cab07a50c9c9d17ab3d695f2241e4c3",
     "tools/chatgpt/base.md": "12ed73e1184d8e3142daa2039b99b4f6c91f28f0dca079f4279064788928d106",
     "tools/chatgpt/project.py": "f77ec2b3e5c4e01a42d2bce4a7a711c21416ae749669dc317f12422e31e8faeb",
-    "vibe.toml": "49949d8cf34c7fadc34b03e27cd49477c4dddc81775e9a1da81ec5724be9d682",
+    "vibe.toml": "8670d9fcf577e66ce228630006c4ab3bf83d716a4a2848542d80f7c90c1f4530",
     "vibevm/vibespecs/boot/development-governance.md": "9b850461866c2d779d41ae792539f573c2a53bf38da3d5ff012770f2b35730b3",
     "vibevm/vibespecs/guides/engineering-methods.md": "01103c8d52ab6ebd1acfecbce35e7b425db4d747094c6a2ac76289b875906248",
     "vibevm/vibespecs/guides/human-command-interaction.md": "7591ac240ea5da1f352ba6746557dc028260029367811c066b3e5e4dde58d390",
-    "vibevm/vibespecs/guides/onboarding-examples.md": "a4ecd41a080e88e038c8443c4254c82cb356b537613e9a1bf9a0fcfa8c91d4eb",
+    "vibevm/vibespecs/guides/onboarding-examples.md": "bfe17aaae2641bfa6e6476cada8a32b3f3db0a6d45e6a42ca9cc702d59d9e598",
     "vibevm/vibespecs/guides/onboarding.md": "cd8eb3b3c62af305bc22cbf23992fd3d99c9108e3f60453ac8f3adc9142a5baa",
     "vibevm/vibespecs/guides/small-improvements.md": "cc313a9ee9ddf4fa4a3e39df8a0b6fab4f5c336020e69683175ecf97dc21f1d2",
     "vibevm/vibespecs/protocols/context-loading.md": "a65b20cae499cb443d2abc2e0f4176e0d191ce848249daab859fe8056abddf48",
@@ -26,10 +26,10 @@
     "vibevm/vibespecs/protocols/requirement-authority.md": "6b1b2983e45aa4bd3463fbc2ee8691ecb1b3e7d4c065ea33a3f28971ecb01d6a",
     "vibevm/vibespecs/protocols/self-adoption.md": "d49a3a8bdb648cfbc24a823e7f6e9abb6315f71ded6677453c0260849255ece4",
     "vibevm/vibespecs/protocols/small-improvements.md": "e0a80b9dce4c8ace409b17eae0e19725c637c944012fab98ea4b5cfc7381882b",
-    "vibevm/vibespecs/protocols/task-handoff.md": "bb7b836ec1a1c1867df9efd3ea607f64e0eb9cc8079cb0ea4d77efe2b4a4b611"
+    "vibevm/vibespecs/protocols/task-handoff.md": "d4764217c0cfafbae8d7fed7ab320b86a0ff3c04475a8751f1161b2cff9c3619"
   },
   "source_path": "packages/development-governance",
   "source_repository": "https://github.com/jresearchsoftware/shared-governance",
-  "source_revision": "c98fc920fdc8568aeb6aa61dbac8251b94f0c8ed",
-  "version": "12.5.3"
+  "source_revision": "4d831101addd02e00296ed6c09afaf4e92514f8e",
+  "version": "12.5.4"
 }
